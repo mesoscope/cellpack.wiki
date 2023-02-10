@@ -12,5 +12,6 @@
   - debug sparse grid spacing aberration  
 ### TODOs:
 1. run similarity analysis on new scaled distance code (Saurabh)
+    - consider pulling packing id from recipe version to display in similarity heatmaps
 2. post images to AWS for auto validation (Megan)
 3. compare contents of local items and database items instead of just strings (Ruge) 
