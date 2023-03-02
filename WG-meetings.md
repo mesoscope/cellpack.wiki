@@ -1,3 +1,12 @@
+## Mar 2, 203:
+### Updates:
+1. Work on GradientData class to validate gradient options
+
+### TODOs:
+1. look into `build_directional_weight_map` and `get_direction_length`. Refer to new gradient schema wiki for details on directional gradient.
+
+
+
 ## Jan 31, 2023:
 ### Updates 
 1. PR Updates:
