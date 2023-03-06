@@ -1,4 +1,4 @@
-## Mar 2, 203:
+## Mar 2, 2023:
 ### Updates:
 1. Work on GradientData class to validate gradient options
 
