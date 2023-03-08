@@ -1,9 +1,24 @@
+## Mar 8, 2023:
+
+### Updates:
+1. Vector Gradient work
+2. Partner packing (almost) ready for PR
+3. Firebase upload (almost) ready for PR
+
+### TODOs:
+1. Tests for Partner Packing - Megan
+    1. Make sure repelling works
+1. Make "center" optional for vector gradient mode - Saurabh
+1. Format version migration for new gradient settings -Saurabh (after partners PR)
+2. Analysis report for partners: get partner distance distribution - Saurabh
+3. Code cleanup - Ruge
+
 ## Mar 2, 2023:
 ### Updates:
 1. Work on GradientData class to validate gradient options
 
 ### TODOs:
-1. look into `build_directional_weight_map` and `get_direction_length`. Refer to new gradient schema wiki for details on directional gradient.
+1. look into `build_directional_weight_map` and `get_direction_length`. Refer to new gradient schema wiki for details on directional gradient. - DONE
 
 
 
