@@ -4,6 +4,11 @@
 2. Gradient packing new schema is in review
 3. Able to identify first collision in jitter 
 
+### TODO:
+1. discuss save voxelized image/ schedule pair programming? 
+2. Present updates at march 23rd meeting
+3. New partner packing: also be able to define a compartment as a partner
+
 ## Mar 8, 2023:
 
 ### Updates:
@@ -14,10 +19,10 @@
 ### TODOs:
 1. Tests for Partner Packing - Megan - DONE
     1. Make sure repelling works - DONE
-1. Make "center" optional for vector gradient mode - Saurabh
-1. Format version migration for new gradient settings -Saurabh (after partners PR)
-2. Analysis report for partners: get partner distance distribution - Saurabh
-3. Code cleanup - Ruge
+1. Make "center" optional for vector gradient mode - Saurabh - DONE
+1. Format version migration for new gradient settings -Saurabh (after partners PR) - DONE
+2. Analysis report for partners: get partner distance distribution - Saurabh - in progress 
+3. Code cleanup - Ruge - in progress
 
 ## Mar 2, 2023:
 ### Updates:
