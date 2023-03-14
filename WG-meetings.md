@@ -4,10 +4,11 @@
 2. Gradient packing new schema is in review
 3. Able to identify first collision in jitter 
 
-### TODO:
+### TODO/discussion points:
 1. discuss save voxelized image/ schedule pair programming? 
 2. Present updates at march 23rd meeting
 3. New partner packing: also be able to define a compartment as a partner
+4. combinations of stochastic packing and gradients 
 
 ## Mar 8, 2023:
 
