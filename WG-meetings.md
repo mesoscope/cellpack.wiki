@@ -8,6 +8,7 @@
 
 ### TODO/discussion Points:
 1. Discuss the possibility of implementing a feature to save voxelized images
+   - Dan, Alli, Jessica
 2. Live analysis mode - options from the analysis config file
 2. Schedule pair programming sessions to work on saving voxeling outputs - Megan 
 3. Megan - fix partner packing using keys
