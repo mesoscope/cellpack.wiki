@@ -1,3 +1,13 @@
+## March 28, 2023
+
+### Updates:
+1. Presented at WG meeting
+2. Agreed jitter as is does not work - Draft PR has debugging changes that we can make more formalize  
+3. Worked on upload duplicate check
+### TODO/discussion Points:
+Discuss the possibility of implementing a feature to save voxelized images
+Schedule pair programming sessions to work on the project together
+
 ## Mar 14, 2023:
 ### Update:
 1. Finished partner packing
