@@ -2,7 +2,7 @@
 
 ### Updates:
 1. Presented at WG meeting
-2. Agreed jitter as is does not work - Draft PR has debugging changes that we can make more formalize  
+2. Agreed jitter as is does not work - Draft PR has debugging changes that we can make more formalized   
 3. Worked on upload duplicate check
 ### TODO/discussion Points:
 Discuss the possibility of implementing a feature to save voxelized images
