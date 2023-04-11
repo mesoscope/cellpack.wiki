@@ -1,3 +1,11 @@
+## April 11, 2023
+### Updates
+1. Aditya finished updates to analysis PR workflow 
+2. Megan and Saurabh combined changes to Env and Analysis code 
+3. Small changes: Saurabh fixed ploty plots for multi runs and Megan added recipe info to simulacrum metadata file header 
+4. Ruge added unit tests for upload (is this PR ready?)
+5. Saurabh has new analysis code, Megan is working on a fix to partner packing schema still 
+
 ## March 28, 2023
 
 ### Updates:
