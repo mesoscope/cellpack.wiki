@@ -2,9 +2,14 @@
 ### Updates
 1. Aditya finished updates to analysis PR workflow 
 2. Megan and Saurabh combined changes to Env and Analysis code 
-3. Small changes: Saurabh fixed ploty plots for multi runs and Megan added recipe info to simulacrum metadata file header 
-4. Ruge added unit tests for upload (is this PR ready?)
+3. Small changes: Saurabh fixed ploty plots for multi runs and Megan added recipe info to simularium metadata file header 
+4. Ruge added unit tests for upload PR - needs review now
+5. Ruge: separate PR for additional tests, also ready for review
 5. Saurabh has new analysis code, Megan is working on a fix to partner packing schema still 
+6. Saurabh PR for live analysis
+
+### TODO/Discussion points:
+1. Megan - add Jessica to TIFF meeting
 
 ## March 28, 2023
 
