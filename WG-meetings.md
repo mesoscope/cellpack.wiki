@@ -1,3 +1,16 @@
+## April 25, 2023
+### Updates
+1. Megan out until the 10th. 
+2. Saurabh has first version of TIFF output - spheres and meshes 
+3. Need to review Ruge's PR
+5. Aditya has been working on the markdown writer 
+
+### TODO:
+1. Saurabh will look into gradient error 
+2. Aditya will work on sphere tree implementation 
+3. Saurabh will be presenting cellPACK at lunch meeting
+
+
 ## April 11, 2023
 ### Updates
 1. Aditya finished updates to analysis PR workflow 
