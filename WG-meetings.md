@@ -1,3 +1,13 @@
+## May 23, 2023
+### Updates 
+1. TIFF output is done
+2. Ruge waiting on reviews on upload tests
+3. Markdown writer - has a path bug that needs to be fixed
+4. Saurabh has packings running in parallel 
+
+### TODO:
+
+
 ## April 25, 2023
 ### Updates
 1. Megan out until the 10th. 
