@@ -1,3 +1,19 @@
+## June 6, 2023
+### Updates:
+1. Can run PILR analysis on a dockerized image in parallel: example run for 305 peroxisome packing
+2. Can upload gradients to firebase - waiting for review/feedback
+3. Can pack ingredients with variable counts when running multiple packings
+
+### TODO:
+1. TIFF image PR comments, refactoring - Saurabh
+2. Parallel packing with meshes
+3. Markdown writer updates - Aditya
+4. Add tests for variable counts, use the same random seed for packing - Saurabh
+5. Run recipes from firebase (waiting for upload PR review/merge) - Ruge
+
+### Ideas:
+1. Gradually increase resolution of the radial PILR correlation, starting with 2 bins to separate nuclear vs cytosolic structures, continue to finer bins for radial variation.
+
 ## May 23, 2023
 ### Updates 
 1. TIFF output is done
