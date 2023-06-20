@@ -1,3 +1,15 @@
+June 20th, 2023
+### Update:
+1. We are presenting at CellularMorph on Thursday: mostly on correlation analysis for punctuate structures
+2. Review of the database upload/download system
+3. Set up creds system for firebase 
+
+### TODO:
+1. Include 1 and 3 from below in a slide about our analysis progress 
+2. Megan: review open PRs
+3. Saurabh: Open 1 more PR 
+4. Ruge: new issue, setting up S3 write (could use the same creds setup for AWS credentials)
+
 ## June 6, 2023
 ### Updates:
 1. Can run PILR analysis on a dockerized image in parallel: example run for 305 peroxisome packing
