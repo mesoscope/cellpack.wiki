@@ -6,6 +6,7 @@ June 20th, 2023
 
 ### TODO:
 1. Include 1 and 3 from below in a slide about our analysis progress 
+2. Megan: make problem statement slide for CellMorph WG meeting 
 2. Megan: review open PRs
 3. Saurabh: Open 1 more PR 
 4. Ruge: new issue, setting up S3 write (could use the same creds setup for AWS credentials)
