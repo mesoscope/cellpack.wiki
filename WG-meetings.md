@@ -1,4 +1,4 @@
-June 20th, 2023
+## June 20th, 2023
 ### Update:
 1. We are presenting at CellularMorph on Thursday: mostly on correlation analysis for punctuate structures
 2. Review of the database upload/download system
