@@ -1,3 +1,12 @@
+## July 18th, 2023
+### Update
+1. We had two meetings about problems and future directions of correlations analysis. 
+- Suggestions: 
+    * PCA on individual PILRs 
+    * 3D PILR, with progressive subdivisions. Average over phi 
+2. Can run multiple packings in parallel on the same recipe with meshes now 
+3. In progress: upload results to AWS automatically and open in Simularium browser window
+
 ## June 20th, 2023
 ### Update:
 1. We are presenting at CellularMorph on Thursday: mostly on correlation analysis for punctuate structures
