@@ -17,7 +17,7 @@
 1. Pack peroxisomes in cell shapes
     * use variable count?
     * replicates/randomness
-    * discuss with WG?
+    * discuss with WG to figure out best next steps
 
 ## July 18th, 2023
 ### Update
