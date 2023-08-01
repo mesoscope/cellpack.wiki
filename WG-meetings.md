@@ -1,3 +1,24 @@
+## August 1st, 2023
+### Update
+1. PaCMAP on individual PILRs does not show any trends
+    * Try basic PCA
+2. Waiting for 3D PILR reshaping from Matheus
+3. PR for vectorizing mesh inside-outside points
+    * Compromise between speed and memory usage - make it an option (?)
+4. Try packing peroxisomes in actual cell shapes
+    * have the meshes ready
+    * script is ready to run
+    * waiting to start a packing run for all peroxisome cell shapes
+5. PR to check if PR exists before running workflow is ready for review
+6. Submitted abstract to ASCB
+    * submitted for talk AND poster
+
+### TO-DO:
+1. Pack peroxisomes in cell shapes
+    * use variable count?
+    * replicates/randomness
+    * discuss with WG?
+
 ## July 18th, 2023
 ### Update
 1. We had two meetings about problems and future directions of correlations analysis. 
