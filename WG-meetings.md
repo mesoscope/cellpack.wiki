@@ -1,3 +1,16 @@
+## August 15th, 2023 
+### Update
+1. Got code from Matheus on how to reshape PILR into 3D 
+- plot PILR in 3D
+- discuss how to compare areas in 3D, start averaging over the phi angle 
+2. Need a working group meeting. How many packings per each shape. 
+3. Approved 2 open PRs, need a few changes on the upload to s3 PR 
+
+### TODOs:
+1. Saurabh - Open 1 line PR to fix linting issue 
+2. Ruge - Address changes on upload to s3 PR, merge approved PRs
+3. Megan - go through the backlog and assign/close/edit issues
+
 ## August 1st, 2023
 ### Update
 1. PaCMAP on individual PILRs does not show any trends
