@@ -1,3 +1,14 @@
+## August 29th, 2023
+### Update
+1. Presented in cellMorph meeting, got a lot of TODOs
+- created an [analysis repo with the TODOs as issues](https://github.com/mesoscope/cellpack-analysis/issues) 
+2. We moved the group programming to Fridays 
+3. Saurabh - has does some of the initial investigations of the PaCMAP results 
+
+### TODOs
+1. Ruge - Separate out upload to s3 PR with just the needed changes so it's not dependent on merging the run from firebase code
+2. Saurabh - Pack peroxisomes in real cell shapes 
+
 ## August 15th, 2023 
 ### Update
 1. Got code from Matheus on how to reshape PILR into 3D 
@@ -7,9 +18,9 @@
 3. Approved 2 open PRs, need a few changes on the upload to s3 PR 
 
 ### TODOs:
-1. Saurabh - Open 1 line PR to fix linting issue 
-2. Ruge - Address changes on upload to s3 PR, merge approved PRs
-3. Megan - go through the backlog and assign/close/edit issues
+1. Saurabh - Open 1 line PR to fix linting issue: DONE
+2. Ruge - Address changes on upload to s3 PR - still working, merge approved PRs - DONE
+3. Megan - go through the backlog and assign/close/edit issues -DONE
 
 ## August 1st, 2023
 ### Update
