@@ -12,6 +12,9 @@ env
 
 containers 
     .molecules # array of [(x,y,z), rotation, ingredient, radius]
+
+ingredient
+    .results # an array of [position, rotation]
 ```
 
 ### Questions:
