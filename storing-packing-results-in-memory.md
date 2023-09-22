@@ -1,4 +1,4 @@
-cellPack results data structures  
+cellPack results data structures  BEFORE
 
 ```python
 env
@@ -26,3 +26,16 @@ ingredient
 ### TODO:
 * we should have one "store" function that stores the data (right now each place function updates .rTrans for example
 * we should have one way we're storing the data that we then use in all downstream results 
+
+
+AFTER:
+```python
+env
+    .packed_objects # a class that holds an array of PackedObject, and has helper functions for getting things like all the positions or all the radii of the currently packed objects
+
+containers 
+    .packed_objects # a subset of all packed objects, and only the ones that are in this container
+
+ingredient
+    .results # an array of [position, rotation]
+```
