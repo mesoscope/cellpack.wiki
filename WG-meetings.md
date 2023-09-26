@@ -1,3 +1,21 @@
+## September 26th, 2023
+### Update
+1. We finished variable sized packing, in review, includes a cleanup of how we're saving results in memory
+2. Fix to assignment for compartments
+3. Fix to inversion in gradients 
+4. Add upload config option 
+5. Worked on the dropbox bug, but still not loading in Simularium 
+6. In progress: packing peroxisomes in real cells with inverted gradients 
+7. Onboarded Karthik
+
+### TODO:
+1. Megan - Check on objloader in Simularium viewer for new dropbox link format 
+2. Ruge is continuing to work on the inherit key for firebase recipes 
+3. Ruge - delete old results from amazon and firebase 
+4. Ruge - save metadata of results to firebase
+5. Friday group programming start on saving multiple results to one Simularium file using time (hand of to Karthik to finish)
+6. Saurabh - analyze the new packing results with peroxisomes 
+
 ## August 29th, 2023
 ### Update
 1. Presented in cellMorph meeting, got a lot of TODOs
