@@ -6,13 +6,13 @@
 4. PR results in memory breaks image creation, need to check on how it's called. maybe add tests for voxelization functions?
 
 ### TODO: 
-1. if PRs are dependent on each other, keep one as a draft so people know which one to review first. 
-2. Ruge - working on delete old files 
-3. Review open PRs 
-4. group programming: work on multiple files saved in Simularium time. 
-5. analysis - reconstruct 3D packings from PILRs good topic for WG meeting
-6. start thinking about what we want to present at the cellMorph meeting on 10/26 (Thursday). 
-7. make talk for Wednesday lunch on the 18th 
+- [ ] if PRs are dependent on each other, keep one as a draft so people know which one to review first. 
+- [ ] Ruge - working on delete old files 
+- [ ] Review open PRs 
+- [ ] group programming: work on multiple files saved in Simularium time. 
+- [ ] analysis - reconstruct 3D packings from PILRs good topic for WG meeting
+- [ ] start thinking about what we want to present at the cellMorph meeting on 10/26 (Thursday). 
+- [ ] make talk for Wednesday lunch on the 18th 
 
 ## September 26th, 2023
 ### Update
