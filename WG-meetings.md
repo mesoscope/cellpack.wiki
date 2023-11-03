@@ -1,3 +1,17 @@
+## November 3, 2023
+### Update
+1. We've merged the store results in time PR
+2. Tentatively: everything having to do with dropbox links is fixed. 
+3. Saurabh has run packings on endosomes 
+4. Ruge has merged the inherit key PR
+5. can specify which grid file to load by path 
+6. s3 upload: separated out uploading and opening the results in a new tab. 
+7. lifecycle rule for s3 setup 
+
+### TODO:
+1. Megan needs to review Ruge's PR 
+2. run analysis and slides for working group on Tuesday and ASCB practice talk on Thursday 9th
+
 ## October 10, 2023
 ### Update
 1. Megan hasn't yet checked on OBJ loader in viewer, but did look at how the viewer was handling dropbox links. 
@@ -6,13 +20,13 @@
 4. PR results in memory breaks image creation, need to check on how it's called. maybe add tests for voxelization functions?
 
 ### TODO: 
-- [ ] if PRs are dependent on each other, keep one as a draft so people know which one to review first. 
-- [ ] Ruge - working on delete old files 
-- [ ] Review open PRs 
-- [ ] group programming: work on multiple files saved in Simularium time. 
-- [ ] analysis - reconstruct 3D packings from PILRs good topic for WG meeting
-- [ ] start thinking about what we want to present at the cellMorph meeting on 10/26 (Thursday). 
-- [ ] make talk for Wednesday lunch on the 18th 
+- [x] if PRs are dependent on each other, keep one as a draft so people know which one to review first. 
+- [x] Ruge - working on delete old files 
+- [x] Review open PRs 
+- [x] group programming: work on multiple files saved in Simularium time. 
+- [x] analysis - reconstruct 3D packings from PILRs good topic for WG meeting
+- [x] start thinking about what we want to present at the cellMorph meeting on 10/26 (Thursday). 
+- [x] make talk for Wednesday lunch on the 18th 
 
 ## September 26th, 2023
 ### Update
