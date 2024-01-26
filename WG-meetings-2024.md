@@ -1,3 +1,13 @@
+## Jan 26th, 2024
+### Updates
+1. fixed issue with surface packing 
+2. Reviewed open gradient image PR (still needs second review, and requested one small change)
+2. Started reading staging firebase setup PR, but need to finish review 
+
+### TODO: 
+1. remove panda3d
+2. start on some issues towards making cellpack usable by other people 
+
 ## Jan 19th, 2024
 ### Update
 1. we work on #213 but didn't finish, some meshes seem to not be loading correctly 
