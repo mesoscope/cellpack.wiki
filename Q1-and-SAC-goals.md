@@ -1,0 +1,43 @@
+### Goals
+1. Be able to define baseline variation/randomness, ie null hypothesis 
+2. Determine rules for peroxisomes and endosomes 
+3. Apply to variance analysis (2.0), do we have a new way to define sameness between punctate structures?
+4. Make cellPACK more usable by people outside our group 
+
+
+
+**New features** 
+
+- [ ] (*1) Combine rules/gradients, with different weights 
+- [ ] (*2) Publish cellPACK on pypi test installation as a third party user.
+- [ ] - Complex weight maps: example using the position of other structures as grid weights 
+- [ ]  (after work for manuscript is in a good place) Filament packing (either Actin or mitochondria)
+    - [ ] use third party for cylinder packing?
+    - [ ] have to finish the code for converting to Simularium for visualization 
+
+
+**Analysis**: 
+
+- [ ] - (*3) Text debt/maintenance on cellPack analysis repo. Done when we have a pipeline that re-creates the peroxisomes analysis results. In addition to cellPACK make sure other deps are available publicly.  Update the README to make other people able to use the pipelines. 
+    -  [ ] [Depends on *2]
+- [ ] (stretch) with new pairwise calculations, rerun on the variance paper dataset to compare the heat map/clustering result. 
+- [ ] Confidence check: reproduce the observed curve as a function and use it as and input to a distance-based weighting function
+      - [ ] pack in mean cell an in the 302 real cells to confirm that cellPACK is behaving
+
+**Long term goal of having cellPack run fully in browser:** 
+
+- [ ] (*4) Put cellPack on a server 
+    - [Depends on *2] 
+- [ ] (stretch) prototype front end site. MVP: ability to change a parameter in existing recipe and pack. 
+
+**(5) manuscript of punctate packing** 
+- [Depends on *3]
+- [ ] - Endosome packing
+    - [Depends on *1]
+ - Peroxisomes 
+- [ ]    - finish up count and size analysis 
+- [ ]     - request microscopy experiments to support ideas:
+- [ ]          - could we get a time-series FOV over 2-3 days and a shorter high-res time series to understand Peroxisome localization cycles for example: do they wander in/out randomly or are they born near the nuclear surface and tend to migrate out slowly and die near the cells surface or are they super-stable and maybe just wander/migrate very slowly out, or even just get born and tend to stay in one area?
+
+
+
