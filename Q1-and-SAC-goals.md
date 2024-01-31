@@ -32,12 +32,12 @@
 
 **(5) manuscript of punctate packing** 
 - [Depends on *3]
-- [ ] - Endosome packing
+- [ ] Endosome packing
     - [Depends on *1]
  - Peroxisomes 
-- [ ]    - finish up count and size analysis 
-- [ ]     - request microscopy experiments to support ideas:
-- [ ]          - could we get a time-series FOV over 2-3 days and a shorter high-res time series to understand Peroxisome localization cycles for example: do they wander in/out randomly or are they born near the nuclear surface and tend to migrate out slowly and die near the cells surface or are they super-stable and maybe just wander/migrate very slowly out, or even just get born and tend to stay in one area?
+- [ ] finish up count and size analysis 
+- [ ] request microscopy experiments to support ideas:
+    - [ ] could we get a time-series FOV over 2-3 days and a shorter high-res time series to understand Peroxisome localization cycles for example: do they wander in/out randomly or are they born near the nuclear surface and tend to migrate out slowly and die near the cells surface or are they super-stable and maybe just wander/migrate very slowly out, or even just get born and tend to stay in one area?
 
 
 
