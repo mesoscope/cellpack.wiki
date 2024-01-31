@@ -12,6 +12,8 @@
 
 Not anticipating devops support being needed until after SAC. 
 
+## Tasks
+
 **New features** 
 
 - [ ] (*1) Combine rules/gradients, with different weights 
