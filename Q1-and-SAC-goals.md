@@ -1,17 +1,23 @@
 ### Goals
 1. Be able to define baseline variation/randomness, ie null hypothesis 
-2. Determine rules for peroxisomes and endosomes 
+2. Determine rules for peroxisomes and endosomes and draft manuscript
 3. Apply to variance analysis (2.0), do we have a new way to define sameness between punctate structures?
 4. Make cellPACK more usable by people outside our group 
 
+Major time commitments from 
+1. Megan
+2. Saurabh
+3. Ruge 
+4. Karthik 
 
+Not anticipating devops support being needed until after SAC. 
 
 **New features** 
 
 - [ ] (*1) Combine rules/gradients, with different weights 
 - [ ] (*2) Publish cellPACK on pypi test installation as a third party user.
-- [ ] - Complex weight maps: example using the position of other structures as grid weights 
-- [ ]  (after work for manuscript is in a good place) Filament packing (either Actin or mitochondria)
+- [ ] Complex weight maps: example using the position of other structures as grid weights 
+- [ ] AFTER Q1: Filament packing (either Actin or mitochondria)
     - [ ] use third party for cylinder packing?
     - [ ] have to finish the code for converting to Simularium for visualization 
 
