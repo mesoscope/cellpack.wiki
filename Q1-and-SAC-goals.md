@@ -1,10 +1,10 @@
-### Goals
+## Goals
 1. Be able to define baseline variation/randomness, ie null hypothesis 
 2. Determine rules for peroxisomes and endosomes and draft manuscript
 3. Apply to variance analysis (2.0), do we have a new way to define sameness between punctate structures?
 4. Make cellPACK more usable by people outside our group 
 
-Major time commitments from 
+### Major time commitments from 
 1. Megan
 2. Saurabh
 3. Ruge 
