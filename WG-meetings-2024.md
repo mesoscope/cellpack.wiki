@@ -1,3 +1,13 @@
+## Feb 2nd, 2024
+### Updates
+1. removed panda3d (in review)
+2. Met with Jessica to discuss pipeline optimization/tooling, going to have an ongoing meeting to coordinate efforts 
+
+### TODO: 
+1. Path validation PR to open 
+2. PR comment 
+3. see if we can take a cellMorph meeting after BPS to have Julie see new data
+
 ## Jan 26th, 2024
 ### Updates
 1. fixed issue with surface packing 
