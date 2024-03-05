@@ -1,3 +1,13 @@
+## March 5th, 2024
+### Updates
+1. Presented at BPS 
+2. Started cellpack infrastructure meetings (pipeline optimization/tooling)
+3. generated synthetic data for representation learning group 
+
+### TODO:
+1. talk to Alli (working with Ruge to make a cellpack server)
+
+
 ## Feb 2nd, 2024
 ### Updates
 1. removed panda3d (in review)
