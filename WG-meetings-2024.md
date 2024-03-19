@@ -11,6 +11,7 @@
 1. Saurabh: review PR #230
 2. Saurabh/Karthik: Install cellPACK from PyPI in the cellpack-analysis repository
 3. Lunch meeting updates on April 17th - Follow up and outline on 2nd March
+4. Ruge: issue #238
 
 ## March 5th, 2024
 ### Updates
