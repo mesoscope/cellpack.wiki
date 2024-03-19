@@ -1,3 +1,17 @@
+## March 19th, 2024
+### Updates
+1. Set up meeting with Alli re: cellPACK server on 20th March
+2. Merged PR 224, 237
+3. Firebase packing path updates
+4. Published a new version on PyPI
+5. removed cvapipe analysis dependency from the cellpack-analysis repo
+6. Presented updates at the scientific simulations WG - punctate analysis on observed peroxisome data
+
+### TODO:
+1. Saurabh: review PR #230
+2. Saurabh/Karthik: Install cellPACK from PyPI in the cellpack-analysis repository
+3. Lunch meeting updates on April 17th - Follow up and outline on 2nd March
+
 ## March 5th, 2024
 ### Updates
 1. Presented at BPS 
