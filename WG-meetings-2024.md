@@ -1,3 +1,14 @@
+## April 2nd, 2024
+### Updates
+1. Discussion on grid point selection for biased packings
+### TODO:
+1. compare distance distributions across elongation shape mode bins
+2. Normalize obtained nuclear distance distribution with the available space to see if we recover a flat line
+
+     a. Can also be used as a test for deviation from randomness
+3. Use z position as a metric to look at endosome distribution
+
+
 ## March 19th, 2024
 ### Updates
 1. Set up meeting with Alli re: cellPACK server on 20th March
