@@ -1,3 +1,17 @@
+## April 16th, 2024 
+### Updates 
+1. Completed: Normalize obtained nuclear distance distribution with the available space to see if we recover a flat line
+1. Progress in analysis pipeline 
+    - Question around using firebase: 
+      - first need to upload local recipes using the `upload` script 
+      - also possible to run a json from AWS? worth pursuing? 
+2. Ruge has open PR for skipping db system in the case that a user is only doing local packing
+3. last presentation April 9: available space investigations 
+4. Proposal for cellPACK server (talk about more today?)
+
+### TODO:
+
+
 ## April 2nd, 2024
 ### Updates
 1. Discussion on grid point selection for biased packings
