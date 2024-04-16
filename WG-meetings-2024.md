@@ -10,6 +10,8 @@
 4. Proposal for cellPACK server (talk about more today?)
 
 ### TODO:
+1. for normalized distribution: 300 cells data pooled together. Try doing it per cell and then plot ratio
+2. ideas: two theories for the observed plot ratio: is it just excluded space? Ie the ER is keeping the peroxisomes from being close to the nucleus? or do they actually have a preference for the edge of ER 
 
 
 ## April 2nd, 2024
