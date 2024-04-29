@@ -17,7 +17,7 @@ Not anticipating devops support being needed until after SAC.
 **New features** 
 
 - [ ] (*1) Combine rules/gradients, with different weights 
-- [ ] (*2) Publish cellPACK on pypi test installation as a third party user.
+- [x] (*2) Publish cellPACK on pypi test installation as a third party user.
 - [ ] Complex weight maps: example using the position of other structures as grid weights 
 - [ ] AFTER Q1: Filament packing (either Actin or mitochondria)
     - [ ] use third party for cylinder packing?
@@ -27,7 +27,7 @@ Not anticipating devops support being needed until after SAC.
 **Analysis**: 
 
 - [ ] - (*3) Text debt/maintenance on cellPack analysis repo. Done when we have a pipeline that re-creates the peroxisomes analysis results. In addition to cellPACK make sure other deps are available publicly.  Update the README to make other people able to use the pipelines. 
-    -  [ ] [Depends on *2]
+    - [Depends on *2]
 - [ ] (stretch) with new pairwise calculations, rerun on the variance paper dataset to compare the heat map/clustering result. 
 - [ ] Confidence check: reproduce the observed curve as a function and use it as and input to a distance-based weighting function
       - [ ] pack in mean cell an in the 302 real cells to confirm that cellPACK is behaving
