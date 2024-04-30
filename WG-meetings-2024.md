@@ -1,3 +1,14 @@
+## April 30th, 2024 
+### Updates 
+1. Presented at cell morph WGF meeting on 25th April
+2. Saurabh was able to upload and run a peroxisome recipe through firebase
+3. Lunch meeting presentation prep
+### TODO:
+1. Saurabh: test loading meshes from s3
+2. Saurabh: loading grid files from s3
+3. Saurabh: look at Ruge's PR
+
+
 ## April 16th, 2024 
 ### Updates 
 1. Completed: Normalize obtained nuclear distance distribution with the available space to see if we recover a flat line
