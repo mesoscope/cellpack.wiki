@@ -7,11 +7,15 @@
 4. if time: discuss questions from the previous server chat
 
 ### Notes
-1. 
+1. Use https:// link instead of s3 URIs for loading meshes from s3
 
 ### Action Items:
 1. Saurabh: loading grid files from s3
 2. Ruge: add plots to result files 
+3. Saurabh: check priority packing (removed functions included some priority calculations) and other functions moved to utils.py. Get rid of unused code completely and move older analyses to the cellpack-analysis repository.
+4. Saurabh: test pdm build backend to manage dependencies, will need to update test workflows as well
+5. Megan: do a first pass of the cellPACK 1 page summary
+6. Saurabh: Incorporate edits from Megan and Graham into cellPACK 1 page summary
 
 
 ## April 30th, 2024 
