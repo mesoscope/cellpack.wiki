@@ -1,3 +1,17 @@
+## May 14th, 2024
+### Updates and agenda
+0. SAC writeup and slides
+1. Loading meshes from s3 does not work in simularium - will need to update `MeshStore.get_mesh_filepath_and_extension(filename)`
+2. github action cache - discuss upgrading to pyproject.toml and python 3.10
+3. discuss cleaning up unused recipes and config options from repo
+
+### Notes
+1. 
+
+### Action Items:
+1. Saurabh: loading grid files from s3
+
+
 ## April 30th, 2024 
 ### Updates 
 1. Presented at cell morph WGF meeting on 25th April
