@@ -1,5 +1,17 @@
-## May 14th, 2024
+## May 28th, 2024
 ### Updates and agenda
+1. the slides for SAC are done 
+2. plots for cellpack results in simularium file is working 
+3. two prs for cleanup 
+4. https links work for loading meshes from s3
+5. merged github action cache so the actions run faster
+
+### TODO (next meeting):
+1. discuss feasibility of uploading a whole bunch of recipes 
+2. discuss grid file paths in firebase? 
+
+## May 14th, 2024
+### Updates and agendatr
 0. SAC writeup and slides
 1. Loading meshes from s3 does not work - will need to update `MeshStore.get_mesh_filepath_and_extension(filename)`
 2. github action cache - discuss upgrading to pyproject.toml and python 3.10
