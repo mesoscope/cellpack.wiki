@@ -1,3 +1,15 @@
+## June 11th, 2024
+### Updates and agenda
+1. PR for loading grid files from s3: need get it to work with firebase upload
+2. SAC is over
+3. Discussed grid file paths 
+
+### TODO: 
+1. upload grid file path to firebase on upload 
+2. need a second approval on open PR 
+3. revisit upload algorithm (debug)
+4. refactor cellpack analysis repo, and do packing with more variation: a more faithful version of the distribution 
+
 ## May 28th, 2024
 ### Updates and agenda
 1. the slides for SAC are done 
