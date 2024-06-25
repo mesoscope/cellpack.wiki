@@ -1,3 +1,14 @@
+## June 25th, 2024
+### Updates and agenda:
+1. PR open for grid_file_path upload
+2. endosome analysis is done 
+3. pair programming on mixed/combined gradients 
+
+### TODO:
+1. review PR
+2. in progress: uploading refactor 
+3. discuss lysosomes (in SciSim meeting)
+
 ## June 11th, 2024
 ### Updates and agenda
 1. PR for loading grid files from s3: need get it to work with firebase upload
