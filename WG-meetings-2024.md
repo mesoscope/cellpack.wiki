@@ -1,3 +1,22 @@
+## July 23th, 2024
+### Updates and agenda:
+1. Lysosomes are not punctate - not worth focusing on in initial analysis
+2. Multiple gradient PRs merged
+3. Markdown Class PR!
+4. Firebase supports gradient arrays!
+5. cellPACK server work: got access to AWS Batch (can run jobs) and ECR (can push images)
+6. Dockerized version of cellPACK is running
+7. Setup hydra for cellpack analysis pipeline
+8. Github workflows and linting for cellpack analysis
+9. ASCB abstract drafted
+10. New packings with peroxisomes and endosomes with count obtained from observed data
+
+### TODO:
+1. Saurabh: Review gradient arrays in Firebase PR
+2. Ruge and Alli: Working on getting recipes to pack using image on ECR
+3. Saurabh: Run punctate analysis on new packings
+4. Ruge: Troubleshoot MarkdownWriter class github workflow
+
 ## June 25th, 2024
 ### Updates and agenda:
 1. PR open for grid_file_path upload
