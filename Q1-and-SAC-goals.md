@@ -16,7 +16,7 @@ Not anticipating devops support being needed until after SAC.
 
 **New features** 
 
-- [ ] (*1) Combine rules/gradients, with different weights 
+- [x] (*1) Combine rules/gradients, with different weights 
 - [x] (*2) Publish cellPACK on pypi test installation as a third party user.
 - [ ] Complex weight maps: example using the position of other structures as grid weights 
 - [ ] AFTER Q1: Filament packing (either Actin or mitochondria)
@@ -43,7 +43,7 @@ Not anticipating devops support being needed until after SAC.
 - [ ] Endosome packing
     - [Depends on *1]
  - Peroxisomes 
-- [ ] finish up count and size analysis 
+- [x] finish up count and size analysis 
 - [ ] request microscopy experiments to support ideas:
     - [ ] could we get a time-series FOV over 2-3 days and a shorter high-res time series to understand Peroxisome localization cycles for example: do they wander in/out randomly or are they born near the nuclear surface and tend to migrate out slowly and die near the cells surface or are they super-stable and maybe just wander/migrate very slowly out, or even just get born and tend to stay in one area?
 
