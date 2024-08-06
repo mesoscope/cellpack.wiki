@@ -1,5 +1,12 @@
 ## July 23th, 2024
 ### Updates and agenda:
+1. 
+
+### TODO:
+1. 
+
+## July 23th, 2024
+### Updates and agenda:
 1. Lysosomes are not punctate - not worth focusing on in initial analysis
 2. Multiple gradient PRs merged
 3. Markdown Class PR!
