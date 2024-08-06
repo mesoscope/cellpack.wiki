@@ -1,9 +1,16 @@
 ## July 23th, 2024
 ### Updates and agenda:
-1. 
+1. ASCB abstract submitted
+2. Markdown writer PR merged
+3. Ruge and Alli have set up a milestone for the cellPACK server
+4. PR for accessing AWS in docker CLI - can pack recipes and save result files to s3 and open results in simularium
+5. cellpack analysis - packings for n=1997 peroxisomes and n=~2500 endosome data started (will take ~5-7 days)
+6. New project for cellpack analysis for better tracking of tasks
 
 ### TODO:
-1. 
+1. Review open PR for accessing AWS in docker CLI
+2. Review packings and run punctate structure analysis on the outputs for the full variance data
+3. Dependabot issue for updated actions
 
 ## July 23th, 2024
 ### Updates and agenda:
