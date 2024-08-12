@@ -19,7 +19,7 @@ Not anticipating devops support being needed until after SAC.
 - [x] (*1) Combine rules/gradients, with different weights 
 - [x] (*2) Publish cellPACK on pypi test installation as a third party user.
 - [ ] Complex weight maps: example using the position of other structures as grid weights 
-- [ ] AFTER Q1: Filament packing (either Actin or mitochondria)
+- [ ] Long term/after punctate analysis conclusion: Filament packing (either Actin or mitochondria)
     - [ ] use third party for cylinder packing?
     - [ ] have to finish the code for converting to Simularium for visualization 
 
