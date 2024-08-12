@@ -30,9 +30,9 @@ Not anticipating devops support being needed until after SAC.
     - [Depends on *2]
 - [ ] (stretch) with new pairwise calculations, rerun on the variance paper dataset to compare the heat map/clustering result. 
 - [ ] Tune the strength of the nucleus gradient to more accurately reproduce some aspects of the observed data.
-      - [ ] match the peak of the distribution?
-      - [ ] minimize the EMD between observed and simulated data (can use rep & learning ML approaches)
-      - [ ] pack in mean cell an in the 305 real cells for peroxisome data to confirm that cellPACK is behaving
+    - [ ] match the peak of the distribution?
+    - [ ] minimize the EMD between observed and simulated data (can use rep & learning ML approaches)
+    - [ ] pack in mean cell an in the 305 real cells for peroxisome data to confirm that cellPACK is behaving
 
 **Long term goal of having cellPack run fully in browser:** 
 
