@@ -28,7 +28,8 @@ Not anticipating devops support being needed until after SAC.
 
 - [ ] - (*3) Text debt/maintenance on cellPack analysis repo. Done when we have a pipeline that re-creates the peroxisomes analysis results. In addition to cellPACK make sure other deps are available publicly.  Update the README to make other people able to use the pipelines. 
     - [Depends on *2]
-- [ ] (stretch) with new pairwise calculations, rerun on the variance paper dataset to compare the heat map/clustering result. 
+- [ ] (stretch) with new pairwise comparisons, rerun on the variance paper dataset to compare the heat map/clustering result. 
+    - [ ] Use the EMD instead of Pearson correlation between PILRs
 - [ ] Tune the strength of the nucleus gradient to more accurately reproduce some aspects of the observed data.
     - [ ] match the peak of the distribution?
     - [ ] minimize the EMD between observed and simulated data (can use rep & learning ML approaches)
