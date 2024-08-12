@@ -40,7 +40,7 @@ Not anticipating devops support being needed until after SAC.
 
 **(5) manuscript of punctate packing** 
 - [Depends on *3]
-- [ ] Endosome packing
+- [x] Endosome packing
     - [Depends on *1]
  - Peroxisomes 
 - [x] finish up count and size analysis 
