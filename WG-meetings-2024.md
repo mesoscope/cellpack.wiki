@@ -2,9 +2,13 @@
 ### Updates and agenda:
 1. PR submitted for dependabot access to AWS
 2. Presented at SciSim WG - updates related to new distances measures and analyses
+3. 
 
 ### TODO:
-1. 
+1. Alli & Ruge - check with DevOps re: permissions
+2. Megan - bring up in RASA meeting as needed
+    1. Alli - write up a list of requirements for RASA
+3. Set up demo of cellPACK server by end-of-month if possible
 
 
 ## August 6th, 2024
