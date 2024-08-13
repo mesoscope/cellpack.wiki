@@ -9,6 +9,9 @@
 2. Megan - bring up in RASA meeting as needed
     1. Alli - write up a list of requirements for RASA
 3. Set up demo of cellPACK server by end-of-month if possible
+4. Megan - look into k means clustering for automated spheretree generator
+5. Saurabh - Try excluded volume packing to reproduce occupancy curve for peroxisomes
+6. Saurabh - Try tuning nucleus bias to match peak in observed distribution
 
 
 ## August 6th, 2024
