@@ -1,4 +1,4 @@
-## July 23th, 2024
+## August 6th, 2024
 ### Updates and agenda:
 1. ASCB abstract submitted
 2. Markdown writer PR merged
