@@ -1,16 +1,10 @@
 ## August 13th, 2024
 ### Updates and agenda:
-1. ASCB abstract submitted
-2. Markdown writer PR merged
-3. Ruge and Alli have set up a milestone for the cellPACK server
-4. PR for accessing AWS in docker CLI - can pack recipes and save result files to s3 and open results in simularium
-5. cellpack analysis - packings for n=1997 peroxisomes and n=~2500 endosome data started (will take ~5-7 days)
-6. New project for cellpack analysis for better tracking of tasks
+1. PR submitted for dependabot access to AWS
+2. Presented at SciSim WG - updates related to new distances measures and analyses
 
 ### TODO:
-1. Review open PR for accessing AWS in docker CLI
-2. Review packings and run punctate structure analysis on the outputs for the full variance data
-3. Dependabot issue for updated actions
+1. 
 
 
 ## August 6th, 2024
