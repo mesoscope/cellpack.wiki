@@ -2,7 +2,6 @@
 ### Updates and agenda:
 1. PR submitted for dependabot access to AWS
 2. Presented at SciSim WG - updates related to new distances measures and analyses
-3. 
 
 ### TODO:
 1. Alli & Ruge - check with DevOps re: permissions
@@ -12,6 +11,7 @@
 4. Megan - look into k means clustering for automated spheretree generator
 5. Saurabh - Try excluded volume packing to reproduce occupancy curve for peroxisomes
 6. Saurabh - Try tuning nucleus bias to match peak in observed distribution
+7. Saurabh - update occupancy plot with units/try with non-scaled distances
 
 
 ## August 6th, 2024
