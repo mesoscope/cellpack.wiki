@@ -1,3 +1,22 @@
+## August 20th, 2024
+### Updates and agenda:
+1. Peroxisome packings done, waiting for endosomes.
+2. Planning meeting with Graham, Megan, Saurabh to discuss next steps for cellPACK analysis.
+3. We're now able to run any local recipe on AWS Batch.
+4. PR for cellPACK dockerfile in review.
+
+### TODO:
+1. Saurabh - Reach out to Graham and work on updating schematics for distance measures
+2. Make and share slides for cell morph WGF
+    - Add Chris' suggestions for PCNA organization
+    - Add discussion points from planning meeting for ER/excluded volume analysis
+    - Add plots with different normalizations
+    - (stretch) [Tune nuclear bias to match observed data](https://github.com/mesoscope/cellpack-analysis/issues/26) 
+3. Schedule small group meeting with Chris and other scientists to discuss new analyses and experiments if needed after the WGF meeting.
+4. Ruge and Alli - finalize plan to submit batch jobs through http requests. Consider cost considerations for lambda vs other tools.
+5. Megan - Pair programming session for spheretree generation
+6. Megan - Review PR for fixing dependabot AWS permissions
+
 ## August 13th, 2024
 ### Updates and agenda:
 1. PR submitted for dependabot access to AWS
