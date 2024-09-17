@@ -1,3 +1,11 @@
+## September 17th, 2024
+### Updates and agenda:
+1. cell morph WGF done
+2. cellPACK selected for talk at ASCB!
+
+### TODO:
+1. 
+
 ## August 20th, 2024
 ### Updates and agenda:
 1. Peroxisome packings done, waiting for endosomes.
