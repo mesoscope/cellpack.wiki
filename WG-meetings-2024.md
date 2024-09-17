@@ -2,9 +2,24 @@
 ### Updates and agenda:
 1. cell morph WGF done
 2. cellPACK selected for talk at ASCB!
+3. Ruge and Alli demo'd the server!
+4. Correction for structure positions outside membrane
+5. currently running calculations to get occupancy for all shapes
 
 ### TODO:
-1. 
+1. Working on getting the API gateway up and running.
+    1. coordinating with the software team to get things into Terraform
+4. Ruge and Alli: Update PRs and issues in the cellPACK repo
+5. Look into dependabot PR
+
+(Before next WG meeting with Megan)
+
+2. Outline talk for ASCB - brainstorming at SciSim WG
+3. Look up who spoke at ASCB subgroup last year and get tips re: structuring the talk
+5. Saurabh - Occupancy plots with non-normalized distance, scaled distance from nucleus
+6. Saurabh - Radial occupancy for ER
+   1. At least based on PILR
+
 
 ## August 20th, 2024
 ### Updates and agenda:
