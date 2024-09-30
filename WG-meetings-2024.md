@@ -1,3 +1,12 @@
+## October 1st, 2024
+### Updates and agenda:
+1. Go over cell morph WGF notes by Jess: https://github.com/mesoscope/cellpack-analysis/issues/27
+2. Share slides with initial results for ER, peroxisome, and endosome correlation
+
+### TODO:
+1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
+2. Saurabh: get average PILRs for mitochondria, microtubules, and Golgi for overlap analysis with peroxisomes and endosomes
+
 ## September 17th, 2024
 ### Updates and agenda:
 1. cell morph WGF done
