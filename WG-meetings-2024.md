@@ -6,6 +6,8 @@
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
 2. Saurabh: get average PILRs for mitochondria, microtubules, and Golgi for overlap analysis with peroxisomes and endosomes
+3. Saurabh: calculate individual PILR correlations
+4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare
 
 ## September 17th, 2024
 ### Updates and agenda:
@@ -25,9 +27,9 @@
 
 2. Outline talk for ASCB - brainstorming at SciSim WG
 3. Look up who spoke at ASCB subgroup last year and get tips re: structuring the talk
-5. Saurabh - Occupancy plots with non-normalized distance, scaled distance from nucleus
+5. Saurabh - Occupancy plots with non-normalized distance, scaled distance from nucleus - DONE
 6. Saurabh - Radial occupancy for ER
-   1. At least based on PILR
+   1. At least based on PILR - DONE
 
 
 ## August 20th, 2024
