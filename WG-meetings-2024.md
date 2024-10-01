@@ -2,12 +2,16 @@
 ### Updates and agenda:
 1. Go over cell morph WGF notes by Jess: https://github.com/mesoscope/cellpack-analysis/issues/27
 2. Share [slides](https://alleninstitute-my.sharepoint.com/:p:/g/personal/meganr_alleninstitute_org/EYQIeMxVG4FBjXRlBRHRRH8B8aYzTnKQWNYnIuUDoq2mIQ?e=Dc3QfW) with initial results for ER, peroxisome, and endosome correlation
+3. Set up three endpoints on API gateway
+4. Another PR to address the dependabot secrets access issue 
 
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
 2. Saurabh: get average PILRs for mitochondria, microtubules, and Golgi for overlap analysis with peroxisomes and endosomes
 3. Saurabh: calculate individual PILR correlations
 4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare
+5. Alli: issue [#289](https://github.com/mesoscope/cellpack/issues/289)
+6. Alli and Ruge: issue [#288](https://github.com/mesoscope/cellpack/issues/288)
 
 ## September 17th, 2024
 ### Updates and agenda:
