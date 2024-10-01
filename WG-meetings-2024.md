@@ -1,7 +1,7 @@
 ## October 1st, 2024
 ### Updates and agenda:
 1. Go over cell morph WGF notes by Jess: https://github.com/mesoscope/cellpack-analysis/issues/27
-2. Share slides with initial results for ER, peroxisome, and endosome correlation
+2. Share [slides](https://alleninstitute-my.sharepoint.com/:p:/g/personal/meganr_alleninstitute_org/EYQIeMxVG4FBjXRlBRHRRH8B8aYzTnKQWNYnIuUDoq2mIQ?e=Dc3QfW) with initial results for ER, peroxisome, and endosome correlation
 
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
