@@ -14,7 +14,7 @@
 4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare
 5. Alli: issue [#289](https://github.com/mesoscope/cellpack/issues/289)
 6. Alli and Ruge: issue [#288](https://github.com/mesoscope/cellpack/issues/288)
-7. Mega: continue clustering to convert pdbs to spheretrees
+7. Megan: continue clustering to convert pdbs to spheretrees
 
 ## September 17th, 2024
 ### Updates and agenda:
