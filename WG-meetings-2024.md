@@ -4,6 +4,8 @@
 2. Share [slides](https://alleninstitute-my.sharepoint.com/:p:/g/personal/meganr_alleninstitute_org/EYQIeMxVG4FBjXRlBRHRRH8B8aYzTnKQWNYnIuUDoq2mIQ?e=Dc3QfW) with initial results for ER, peroxisome, and endosome correlation
 3. Set up three endpoints on API gateway
 4. Another PR to address the dependabot secrets access issue 
+5. WIP on a clustering algorithm to convert pdbs to spheretrees
+    - There is an issue converting units to be usable with cellPACK
 
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
@@ -12,6 +14,7 @@
 4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare
 5. Alli: issue [#289](https://github.com/mesoscope/cellpack/issues/289)
 6. Alli and Ruge: issue [#288](https://github.com/mesoscope/cellpack/issues/288)
+7. Mega: continue clustering to convert pdbs to spheretrees
 
 ## September 17th, 2024
 ### Updates and agenda:
