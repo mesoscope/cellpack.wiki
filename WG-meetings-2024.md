@@ -1,6 +1,11 @@
 ## October 15th, 2024
 ### Updates and agenda:
-1.
+1. APIs are working now. We can get logs, get packing status and submit packing
+    1. Alli has created github issues. 
+    2. Using AWS API Gateway to trigger batch jobs
+2. Currently getting simularium path from logs
+    1. Could get it from packing status?
+    2. Could use the jobid to read status?
 
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
@@ -9,6 +14,8 @@
 3. Saurabh: occupancy plots using different distance metrics
 4. Saurabh: use images to calculate distance distributions directly
 5. Saurabh: [stretch] compare occupancy across cell stages - discuss at next scisim WG?
+6. Use prenv + pdm/poetry to install cellPACK and move away from conda
+7. Megan: continue clustering to convert pdbs to spheretrees
 
 ## October 1st, 2024
 ### Updates and agenda:
