@@ -5,6 +5,7 @@
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
 2. Saurabh: Bring up discussion of potential new data collection for cellPACK data analysis at next scisim WG
+3. Saurabh: fix scaled distance calculations
 3. Saurabh: occupancy plots using different distance metrics
 4. Saurabh: use images to calculate distance distributions directly
 5. Saurabh: [stretch] compare occupancy across cell stages - discuss at next scisim WG?
