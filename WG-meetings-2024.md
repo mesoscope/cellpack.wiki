@@ -1,3 +1,14 @@
+## October 15th, 2024
+### Updates and agenda:
+1.
+
+### TODO:
+1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
+2. Saurabh: Bring up discussion of potential new data collection for cellPACK data analysis at next scisim WG
+3. Saurabh: occupancy plots using different distance metrics
+4. Saurabh: use images to calculate distance distributions directly
+5. Saurabh: [stretch] compare occupancy across cell stages - discuss at next scisim WG?
+
 ## October 1st, 2024
 ### Updates and agenda:
 1. Go over cell morph WGF notes by Jess: https://github.com/mesoscope/cellpack-analysis/issues/27
@@ -9,9 +20,9 @@
 
 ### TODO:
 1. Saurabh: connect with Nivi to go over talk outline for ASCB subgroup
-2. Saurabh: get average PILRs for mitochondria, microtubules, and Golgi for overlap analysis with peroxisomes and endosomes
-3. Saurabh: calculate individual PILR correlations
-4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare
+2. Saurabh: get average PILRs for mitochondria, microtubules, and Golgi for overlap analysis with peroxisomes and endosomes - DONE
+3. Saurabh: calculate individual PILR correlations - DONE
+4. Saurabh: Schedule cellPACK discussion at SciSim WG with Clare - DONE
 5. Alli: issue [#289](https://github.com/mesoscope/cellpack/issues/289)
 6. Alli and Ruge: issue [#288](https://github.com/mesoscope/cellpack/issues/288)
 7. Megan: continue clustering to convert pdbs to spheretrees
