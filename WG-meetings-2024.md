@@ -1,3 +1,10 @@
+## October 29th, 2024
+### Updates and agenda:
+1. PR open for job_id storage 
+
+### TODO:
+1. start looking at querying firebase for the job id and url 
+
 ## October 15th, 2024
 ### Updates and agenda:
 1. APIs are working now. We can get logs, get packing status and submit packing
