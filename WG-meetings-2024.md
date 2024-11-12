@@ -1,3 +1,10 @@
+## November 12th, 2024
+### Updates and agenda:
+1. PR open for removing conda
+
+### TODO:
+1. 
+
 ## October 29th, 2024
 ### Updates and agenda:
 1. PR open for job_id storage 
