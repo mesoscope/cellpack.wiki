@@ -1,9 +1,16 @@
 ## November 12th, 2024
 ### Updates and agenda:
 1. PR open for removing conda
+2. Discussion around cellPACK in v2
+3. Punctate analysis updates: Re-running peroxisome and endosome packings with corrected mesh offset, ER meshes created
+4. Working on frontend for cellPACK server and connecting it with backend on AWS
 
 ### TODO:
-1. 
+1. Graham: Follow up with Susanne re: Liberali Lab and cellPACK
+2. Saurabh: Run peroxisome and endosome packings in the presence of ER mesh
+3. More tests for removing conda PR: Look into how removing conda affects the Docker image on ECR
+4. Review PR for adding `job_id` to firebase
+5. ASCB practice talks: Dec 5 (TBD)
 
 ## October 29th, 2024
 ### Updates and agenda:
