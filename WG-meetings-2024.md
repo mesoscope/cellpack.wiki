@@ -1,3 +1,17 @@
+## November 26th, 2024
+### Updates and agenda:
+1. ER-peroxisome and Golgi-endosome packings running
+    1. Compare peroxisome/endosome distributions with and without ER/Golgi (for simulated data)
+    2. Compare peroxisome/endosome distribution with ER with peroxisome distribution in real cells
+2. SciSim WG meeting on Tuesday 12/3, ASCB practice talk with Susanne and Julie on 12/5
+2. cellPACK ASCB talk
+    1. Use EMD comparisons to show shape variation is the most important contributing factor to variation
+    2. Put ER and Golgi comparisons on the same slide
+3. Demo for cellPACK web UI
+
+### TODO:
+1. Push new tag with minor version updated after removing conda
+
 ## November 12th, 2024
 ### Updates and agenda:
 1. PR open for removing conda
