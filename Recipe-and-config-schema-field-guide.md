@@ -4,13 +4,13 @@ This page documents the editable fields in the recipe and config JSON schema use
 
 ### Top-Level Fields
 
-| Field Path | Description | Editable | Editing Method | Notes |
-|------------|-------------|----------|----------------|-------|
-| `name` | Name of the recipe | Yes | Text input | Required, must be unique. If missing, an automatic version number will be appended. |
-| `version` | Recipe version string | No |  | Auto-generated |
-| `format_version` | Schema format version | No |  |  |
-| `bounding_box` | Bounding box of the packing result | No? | Array input / 3D | [minX, minY, minZ], [maxX, maxY, maxZ] |
-| `grid_file_path` | Grid data file path | No |  | Managed by backend. Local file support may be added in the future. |
+| Field Path | Description | Editable | Editing Method | User Visible | Notes |
+|------------|-------------|----------|----------------|-------|-------|
+| `name` | Name of the recipe | Yes | Text input | yes | Required, must be unique. If missing, an automatic version number will be appended. |
+| `version` | Recipe version string | No |  | no | Auto-generated |
+| `format_version` | Schema format version | No |  | no |  |
+| `bounding_box` | Bounding box of the packing result | No? | Array input / 3D | no | [minX, minY, minZ], [maxX, maxY, maxZ] |
+| `grid_file_path` | Grid data file path | No |  | yes | Managed by backend. Local file support may be added in the future. |
 
 
 
